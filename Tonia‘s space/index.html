@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tonia's Space</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Noto+Serif+SC:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="noise"></div>
+
+  <nav>
+    <div class="logo">Tonia's Space</div>
+    <div class="nav-links">
+      <a href=" ">关于我</a >
+      <a href="#diary">碎碎念</a >
+      <a href="#gallery">照片</a >
+      <a href="#guestbook">留言</a >
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="subtitle">欢迎来到我的小角落</p >
+      <h1>Hi, I'm Tonia</h1>
+      <p class="desc">喜欢绿色 / 音乐 / 一个人戴耳机散步</p >
+    </div>
+    <div class="scroll-hint">↓</div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>关于我</h2>
+    <p>不会说粤语的广州人 / 吃不了辣的四川血统 / ESFP<br>喜欢绿色、音乐、一个人戴耳机散步<br>正在慢慢建立属于自己的秩序</p >
+  </section>
+
+  <section class="diary" id="diary">
+    <h2>碎碎念</h2>
+    <div class="diary-list">
+  <div class="diary-item">
+    <span class="date">2026.06</span>
+    <p>「人们太高估感官愉悦了，将精神生活看作是对缺失的感官体验的补偿。然而，感官并不比精神更具价值，反之亦然。因为一切都是合一的，一切同样美好。」<br><span style="color:#8fbc8f;font-size:0.85rem">——赫尔曼·黑塞《克林索尔的最后夏天》</span></p >
+  </div>
+  <div class="diary-item">
+    <span class="date">2026.06</span>
+    <p>「我还会走许多弯路，还会为许多"已实现"感到失望，但一切终将实现他们的意义。」<br><span style="color:#8fbc8f;font-size:0.85rem">——赫尔曼·黑塞《克林索尔的最后夏天》</span></p >
+  </div>
+  <div class="diary-item">
+    <span class="date">2026.05</span>
+    <p>郴州回来了，一个人徒步四公里，666。</p >
+  </div>
+</div>
+  </section>
+
+  <section class="gallery" id="gallery">
+  <h2>照片</h2>
+  <div class="gallery-grid">
+    <img src="assets/images/001.JPG" class="gallery-img" alt="日常">
+    <img src="assets/images/002.JPG" class="gallery-img" alt="日常">
+    <img src="assets/images/003.JPG" class="gallery-img" alt="日常">
+  </div>
+</section>
+
+<section class="music" id="music">
+  <h2>喜欢的音乐</h2>
+  <div class="vinyl-shelf">
+    <div class="vinyl-item">
+      <img src="assets/music/0001.JPG" alt="The Greatest Show">
+      <p class="album-title">The Greatest Show</p >
+      <p class="album-artist">马戏之王</p >
+    </div>
+    <div class="vinyl-item">
+      <img src="assets/music/0002.JPG" alt="Boca">
+      <p class="album-title">Boca</p >
+      <p class="album-artist">Dreamcatcher</p >
+    </div>
+    <div class="vinyl-item">
+      <img src="assets/music/0003.JPG" alt="La La Land">
+      <p class="album-title">La La Land</p >
+      <p class="album-artist">爱乐之城</p >
+    </div>
+    <div class="vinyl-item">
+      <img src="assets/music/0004.JPG" alt="王菲">
+      <p class="album-title">Di-Dar</p >
+      <p class="album-artist">王菲</p >
+    </div>
+    <div class="vinyl-item">
+      <img src="assets/music/0005.JPG" alt="Believe">
+      <p class="album-title">Believe</p >
+      <p class="album-artist">Justin Bieber</p >
+    </div>
+    <div class="vinyl-item">
+      <img src="assets/music/0006.JPG" alt="Abracadabra">
+      <p class="album-title">Abracadabra</p >
+      <p class="album-artist">Lady Gaga</p >
+    </div>
+  </div>
+</section>
+
+
+  <section class="guestbook" id="guestbook">
+    <h2>留言板</h2>
+    <div class="guestbook-form">
+      <input type="text" placeholder="你的名字" id="gb-name">
+      <textarea placeholder="留下你想说的话..." id="gb-msg"></textarea>
+      <button onclick="addMessage()">留言</button>
+    </div>
+    <div class="guestbook-messages" id="gb-list"></div>
+  </section>
+
+  <footer>
+    <p>© Tonia's Space · 用心生活</p >
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
